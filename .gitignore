@@ -1,0 +1,7 @@
+﻿bin/
+dist/
+sources.txt
+.classpath
+.project
+.settings/
+*.class
